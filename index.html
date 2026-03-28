@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Roadmap</title>
+    <style>
+        body {
+            font-family: 'Pyidaungsu', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            padding: 50px;
+        }
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        /* ခလုတ်ပုံစံ */
+        .category-btn {
+            width: 100%;
+            background-color: #3498db;
+            color: white;
+            padding: 15px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            text-align: left;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            justify-content: space-between;
+        }
+        .category-btn:hover {
+            background-color: #2980b9;
+        }
+        /* အသေးစိတ်စာရင်း (အစပိုင်းတွင် ဖျောက်ထားမည်) */
+        .details {
+            display: none;
+            background-color: #f9f9f9;
+            padding: 10px 20px;
+            border-left: 3px solid #3498db;
+            margin-bottom: 10px;
+        }
+        .details ul {
+            list-style: none;
+            padding: 0;
+        }
+        .details li {
+            padding: 8px 0;
+            border-bottom: 1px dotted #ccc;
+            color: #555;
+        }
+        .details li:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📚 လေ့လာမည့် ဘာသာရပ်များ</h2>
+
+    <button class="category-btn" onclick="toggleDetails('web-dev')">
+        Web Development <span>▼</span>
+    </button>
+    <div id="web-dev" class="details">
+        <ul>
+            <li>🔹 HTML & CSS (အခြေခံ)</li>
+            <li>🔹 JavaScript (Programming)</li>
+            <li>🔹 Database (MySQL)</li>
+        </ul>
+    </div>
+
+    <button class="category-btn" onclick="toggleDetails('language')">
+        ဘာသာစကား (Languages) <span>▼</span>
+    </button>
+    <div id="language" class="details">
+        <ul>
+            <li>🔹 English Grammar</li>
+            <li>🔹 Speaking Practice</li>
+            <li>🔹 Vocabulary 3000</li>
+        </ul>
+    </div>
+
+    <button class="category-btn" onclick="toggleDetails('business')">
+        စီးပွားရေးပညာ <span>▼</span>
+    </button>
+    <div id="business" class="details">
+        <ul>
+            <li>🔹 Digital Marketing</li>
+            <li>🔹 Sales Skills</li>
+            <li>🔹 Financial Planning</li>
+        </ul>
+    </div>
+
+</div>
+
+<script>
+    function toggleDetails(id) {
+        var x = document.getElementById(id);
+        if (x.style.display === "block") {
+            x.style.display = "none";
+        } else {
+            x.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
